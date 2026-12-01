@@ -1,0 +1,40 @@
+.github/workflows/ci.yml
+  h_7933a26e3a1c00 1-22
+.gitignore
+  h_7933a26e3a1c00 1-4
+CHANGELOG.md
+  h_7933a26e3a1c00 1-13
+LICENSE
+  h_7933a26e3a1c00 1-21
+README.md
+  h_7933a26e3a1c00 1-102
+cordis.patch.yml
+  h_7933a26e3a1c00 1-9
+docs/DETAIL.md
+  h_7933a26e3a1c00 1-74
+icon.svg
+  h_7933a26e3a1c00 1-31
+index.js
+  h_7933a26e3a1c00 1-323
+locale/en.json
+  h_7933a26e3a1c00 1-7
+locale/ko.json
+  h_7933a26e3a1c00 1-7
+package.json
+  h_7933a26e3a1c00 1-55
+scripts/check.mjs
+  h_7933a26e3a1c00 1-70
+skills/orchestra/SKILL.md
+  h_7933a26e3a1c00 1-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "66792fee21120f5d1a542ed39d367b9067b9b869",
+  "prompts": {},
+  "humans": {
+    "h_7933a26e3a1c00": {
+      "author": "Jason Lee <sh981013s@gmail.com>"
+    }
+  }
+}
