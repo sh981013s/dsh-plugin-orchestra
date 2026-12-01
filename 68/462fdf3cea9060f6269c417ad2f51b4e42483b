@@ -1,0 +1,14 @@
+package.json
+  h_7933a26e3a1c00 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "68462fdf3cea9060f6269c417ad2f51b4e42483b",
+  "prompts": {},
+  "humans": {
+    "h_7933a26e3a1c00": {
+      "author": "Jason Lee <sh981013s@gmail.com>"
+    }
+  }
+}
