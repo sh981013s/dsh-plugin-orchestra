@@ -1,0 +1,7 @@
+{
+	"meta": {
+		"title": "Orchestra",
+		"description": "Plan first, then pick the delegation mechanism. Ships an orchestration skill, a durable task ledger, and a bootstrap prompt that points long tasks at the skill.",
+		"detail": "docs/DETAIL.md"
+	}
+}

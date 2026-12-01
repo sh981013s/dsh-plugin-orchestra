@@ -1,0 +1,7 @@
+{
+	"meta": {
+		"title": "Orchestra",
+		"description": "계획을 먼저 세우고 위임 수단을 고릅니다. 오케스트레이션 스킬, 작업 원장(ledger), 그리고 긴 작업을 스킬로 안내하는 부트스트랩 프롬프트를 제공합니다.",
+		"detail": "docs/DETAIL.md"
+	}
+}

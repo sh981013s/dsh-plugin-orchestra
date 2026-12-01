@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Orchestra">
+	<defs>
+		<linearGradient id="orch-bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#1c2134" />
+			<stop offset="1" stop-color="#0c0f18" />
+		</linearGradient>
+		<linearGradient id="orch-ink" x1="0" y1="1" x2="1" y2="0">
+			<stop offset="0" stop-color="#6f9bff" />
+			<stop offset="1" stop-color="#b79bff" />
+		</linearGradient>
+	</defs>
+	<rect x="8" y="8" width="240" height="240" rx="56" fill="url(#orch-bg)" />
+	<rect x="8.75" y="8.75" width="238.5" height="238.5" rx="55.25" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+	<!-- connection fan: one controller, three workers -->
+	<g fill="none" stroke="#6f9bff" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round">
+		<path d="M150 110 C 168 84, 176 62, 176 44" />
+		<path d="M150 110 C 176 106, 198 106, 214 112" />
+		<path d="M150 110 C 162 132, 166 152, 160 176" />
+	</g>
+	<g fill="#8fb2ff">
+		<circle cx="176" cy="40" r="11" />
+		<circle cx="218" cy="113" r="9" />
+		<circle cx="159" cy="180" r="8" />
+	</g>
+
+	<!-- conductor's baton -->
+	<path d="M62 194 L150 110" stroke="url(#orch-ink)" stroke-width="11" stroke-linecap="round" />
+	<circle cx="62" cy="194" r="12" fill="url(#orch-ink)" />
+	<circle cx="150" cy="110" r="6.5" fill="#ffffff" fill-opacity="0.92" />
+</svg>

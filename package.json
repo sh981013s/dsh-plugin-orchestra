@@ -1,0 +1,55 @@
+{
+	"name": "dsh-plugin-orchestra",
+	"version": "0.1.0",
+	"description": "Plan-first orchestration for DeepSeek Harness: mechanism selection, a durable task ledger, and review before integration.",
+	"license": "MIT",
+	"author": "Jason Lee (sh981013s)",
+	"type": "module",
+	"exports": {
+		".": "./index.js",
+		"./icon": "./icon.svg",
+		"./locale/*": "./locale/*.json"
+	},
+	"files": [
+		"index.js",
+		"cordis.patch.yml",
+		"icon.svg",
+		"locale",
+		"docs",
+		"skills",
+		"README.md",
+		"LICENSE"
+	],
+	"dsh": {
+		"bundle": {
+			"patch": "./cordis.patch.yml"
+		}
+	},
+	"keywords": [
+		"deepseek-harness",
+		"dsh-plugin",
+		"dsh",
+		"orchestration",
+		"agent-skill",
+		"subagent",
+		"workflow",
+		"agent-teams"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/sh981013s/dsh-plugin-orchestra.git"
+	},
+	"homepage": "https://github.com/sh981013s/dsh-plugin-orchestra#readme",
+	"bugs": {
+		"url": "https://github.com/sh981013s/dsh-plugin-orchestra/issues"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"check": "node scripts/check.mjs"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}

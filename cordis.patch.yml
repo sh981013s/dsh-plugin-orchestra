@@ -1,0 +1,9 @@
+# Bundle patch for dsh-plugin-orchestra.
+#
+# One Loader row. `config` is optional here: the plugin's own defaults turn the
+# skill, the bootstrap prompt section and the ledger tool on. Override per
+# profile by editing this row's config in the profile patch instead of here.
+- insert:
+    - id: orchestra
+      name: 'dsh-plugin-orchestra'
+      config: {}
